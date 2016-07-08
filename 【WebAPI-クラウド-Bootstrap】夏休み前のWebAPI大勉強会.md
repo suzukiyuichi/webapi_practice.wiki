@@ -85,5 +85,56 @@ FTPクライアント（FFFTPなど）を使って、以下の設定でファイ
 
 <br/>
 ### ４. 実際にWeb APIから データを取得して見る
+##### WebAPIの全結果を表示するサンプル
+sample.php
+```code
+<?php
 
+$url = 'http://weather.livedoor.com/forecast/webservice/json/v1';
+
+// WebAPIを呼び出す準備
+$ch = curl_init();
+curl_setopt($ch, CURLOPT_URL, $url . '?city=130010'); // URLをセット
+curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'GET'); // HTTPメソッドをセット
+curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false); // 証明書の検証を行わない
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);  // curl_execの結果を文字列で返す
+
+// Web APIを呼び出して結果を取得
+$response = curl_exec($ch);
+
+// Web APIの結果を操作しやすいように加工
+$result = json_decode($response, true);
+curl_close($ch);
+
+// 結果を表示
+
+echo '<pre>';
+print_r($result);
+echo '</pre>';
+```
+
+##### WebAPIの結果の中から特定の結果のみを表示する。
+sample2.php
+```code
+<?php
+
+$url = 'http://weather.livedoor.com/forecast/webservice/json/v1';
+
+// WebAPIを呼び出す準備
+$ch = curl_init();
+curl_setopt($ch, CURLOPT_URL, $url . '?city=130010'); // URLをセット
+curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'GET'); // HTTPメソッドをセット
+curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false); // 証明書の検証を行わない
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);  // curl_execの結果を文字列で返す
+
+// Web APIを呼び出して結果を取得
+$response = curl_exec($ch);
+
+// Web APIの結果を操作しやすいように加工
+$result = json_decode($response, true);
+curl_close($ch);
+
+// 明日の天気だけを表示して見る
+echo $result["forecasts"]["0"]["telop"];
+```
 

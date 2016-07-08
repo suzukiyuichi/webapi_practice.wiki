@@ -138,3 +138,5 @@ curl_close($ch);
 echo $result["forecasts"]["0"]["telop"];
 ```
 
+### ５. BootStrapで見やすくする
+* http://www.tohoho-web.com/ex/bootstrap.html

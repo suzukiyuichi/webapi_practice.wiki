@@ -1,5 +1,3 @@
-## 【WebAPI+クラウド+Bootstrap】夏休み前のWebAPI大勉強会
-
 ### 1. Web API を実際に使ってみよう
 簡単なWebAPIの例と動作確認
 * http://weather.livedoor.com/weather_hacks/webservice

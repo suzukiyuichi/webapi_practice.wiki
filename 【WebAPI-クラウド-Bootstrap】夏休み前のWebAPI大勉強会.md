@@ -112,7 +112,7 @@ echo '<pre>';
 print_r($result);
 echo '</pre>';
 ```
-
+<br/><br/>
 ##### WebAPIの結果の中から特定の結果のみを表示する。
 sample2.php
 ```code

@@ -3,7 +3,7 @@
 * http://weather.livedoor.com/weather_hacks/webservice
 
 ヘッダー認証のいるWebAPIの例と動作確認
-* http://api.biz.crooz.jp/
+* http://api.biz.crooz.co.jp/
 
 WebAPIの動作確認に使うツール
 * [Postman](https://www.google.co.jp/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwje3f2hu-PNAhXGGpQKHcgFCu8QFggfMAA&url=https%3A%2F%2Fchrome.google.com%2Fwebstore%2Fdetail%2Fpostman%2Ffhbjgbiflinjbdggehcddcbncdddomop&usg=AFQjCNEKwgqPDcgrMAsS6iZ8PUYhTzB58A)から操作してみる。
